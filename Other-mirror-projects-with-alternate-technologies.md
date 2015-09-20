@@ -1,0 +1,1 @@
+* [Raspberry Pi with monitor](http://michaelteeuw.nl/tagged/magicmirror) by Michael Teeuw
