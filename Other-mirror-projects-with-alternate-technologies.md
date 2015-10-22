@@ -4,3 +4,4 @@
 * [Arduino, Intel Atom Board, and monitor with Microsoft Lifecam](http://www.ece.cmu.edu/~ece549/spring13/team08/index.html) by Juan Sebastian Angarita
 * [Computer, Arduino, and monitor](http://www.instructables.com/id/The-Magic-Mirror/) by alinke
 * [Android device and IOIO board](http://www.instructables.com/id/Magic-Mirror-Mini-Android-Powered/) by alinke
+* [JavaScript with voice control](https://github.com/evancohen/smart-mirror) by Evan Cohen
