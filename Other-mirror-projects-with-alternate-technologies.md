@@ -5,3 +5,4 @@
 * [Computer, Arduino, and monitor](http://www.instructables.com/id/The-Magic-Mirror/) by alinke
 * [Android device and IOIO board](http://www.instructables.com/id/Magic-Mirror-Mini-Android-Powered/) by alinke
 * [JavaScript with voice control](https://github.com/evancohen/smart-mirror) by Evan Cohen
+* [JavaScript using Meteor on Tablet](https://github.com/lambtron/homemirror) by Andy Jiang
