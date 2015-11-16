@@ -1,3 +1,4 @@
+* [iPad, 3D Printed frame, & web application](https://github.com/mgeraci/auto-hud) by Michael Geraci
 * [JavaScript using ionic on Android](https://github.com/shalotelli/mirror-app) by Sha Alibhai
 * [Raspberry Pi with monitor](http://michaelteeuw.nl/tagged/magicmirror) by Michael Teeuw
 * [Raspberry Pi with monitor plus Hover](http://alaycock.github.io/blog/) by Adam Laycock
