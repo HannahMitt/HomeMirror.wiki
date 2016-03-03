@@ -2,7 +2,7 @@
 * USA
   * New York - [Canal plastic](http://canalplastic.com/)
 * UK
-  * Manchester - Mirrorworld (http://mirrorworld.co.uk)
+  * Manchester - [Mirrorworld](http://mirrorworld.co.uk)
 * Sweden
   * Stockholm - [Söder glas](http://soderglas.se/)
 * Switzerland
