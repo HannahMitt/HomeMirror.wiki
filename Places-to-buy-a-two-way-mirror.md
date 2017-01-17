@@ -1,6 +1,6 @@
-#
-Comprehension of different mirrors with transmission ratings from 3%,8%,12%,80%
+# Comprehension of different mirrors with transmission ratings from 3%,8%,12%,80%
 * German - https://glancr.de/development/test-spionspiegel-fuer-smart-mirrors/
+
 # Places to buy a two-way mirror
 * Germany
   * Online - [Glas-per-Klick](http://glas-per-klick.de/spiegel-antikspiegel/spionspiegel.html)
