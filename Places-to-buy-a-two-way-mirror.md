@@ -3,7 +3,7 @@
 
 # Places to buy a two-way mirror
 * Germany
-  * Online - [Glas-per-Klick](http://glas-per-klick.de/spiegel-antikspiegel/spionspiegel.html)
+  * Online - [Glas-per-Klick](http://glas-per-klick.de/spiegel-antikspiegel/spionspiegel.html) + [picture](https://forum.magicmirror.builders/post/8470)
   * Online - [MySpiegel.de](https://www.myspiegel.de/spionspiegel-pg-2102.html) - Reported to be dark
   * Heilbronn visit [Thread](https://forum.magicmirror.builders/post/8127)
 * Netherlands
