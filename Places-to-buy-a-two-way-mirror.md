@@ -13,7 +13,7 @@
   * New York - [Canal plastic](http://canalplastic.com/)
   * Online - [Amazon](https://www.amazon.com/Two-Way-Glass-Mirror-12/dp/B01MSAZ3PN/)
   * Amazon Generic Search - [Amazon](https://www.amazon.com/s/ref=nb_sb_noss_1?url=search-alias%3Dgarden&field-keywords=two+way+mirror+glass)
-  * Online - https://www.twowaymirrors.com/smart-mirror/
+  * Online - [TwoWayMirrors.com](https://www.twowaymirrors.com/smart-mirror/)
 * UK
   * Manchester - [Mirrorworld](http://mirrorworld.co.uk)
 * Sweden
