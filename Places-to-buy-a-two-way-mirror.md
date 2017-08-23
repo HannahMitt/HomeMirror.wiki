@@ -19,7 +19,7 @@
 * Sweden
   * Stockholm - [Söder glas](http://soderglas.se/)
 * Switzerland
-  * Zurich - [Glas Trösch](http://www.glastroesch.ch/)
+  * ~~Zurich - [Glas Trösch](http://www.glastroesch.ch/)~~ not available
 * Online
   * [TAP Plastics](http://www.tapplastics.com/product/plastics/cut_to_size_plastic/two_way_mirrored_acrylic/558)
   * [Two Way Mirrors](http://www.twowaymirrors.com/acrylic/)
