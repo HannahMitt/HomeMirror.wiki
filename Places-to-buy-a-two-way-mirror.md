@@ -6,7 +6,7 @@
   * Online - [MySpiegel.de](https://www.myspiegel.de/spionspiegel-pg-2102.html) - Reported to be dark
   * Heilbronn visit [Thread](https://forum.magicmirror.builders/post/8127)
 * Netherlands
-  * Online - [Acrylaat Op Maat](http://www.acrylaatopmaat.nl/assortiment/spiegel-3mm-616)
+  * Online - [Acrylaat Op Maat](https://www.acrylopmaat.nl/acryl/spiegel/)
   * Online - [Pyrasied](https://www.pyrasied.nl/product/doorkijkspiegel)
 * USA
   * New York - [Canal plastic](http://canalplastic.com/)
