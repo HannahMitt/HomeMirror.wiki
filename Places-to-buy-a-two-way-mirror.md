@@ -13,6 +13,7 @@
   * Online - [Amazon](https://www.amazon.com/Two-Way-Glass-Mirror-12/dp/B01MSAZ3PN/)
   * Amazon Generic Search - [Amazon](https://www.amazon.com/s/ref=nb_sb_noss_1?url=search-alias%3Dgarden&field-keywords=two+way+mirror+glass)
   * Online - [TwoWayMirrors.com](https://www.twowaymirrors.com/smart-mirror/)
+  * CA, OR, WA - [TAP Plastics](https://www.tapplastics.com/product/plastics/cut_to_size_plastic/two_way_mirrored_acrylic/558)
 * UK
   * Manchester - [Mirrorworld](http://mirrorworld.co.uk)
 * Sweden
